@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>CommitteeHub — Start Your Committee | Premium Onboarding</title>
+  <title>HalaCircle — Start Your Committee | Premium Onboarding</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Ctext y='50%25' x='50%25' dominant-baseline='middle' text-anchor='middle' font-size='48'%3E%F0%9F%8F%A6%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <style>
     * {
@@ -17,9 +17,9 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: #F4F6F8;
-      color: #0B1C3D;
+      font-family: 'Quicksand', sans-serif;
+      background: #F8F6FB;
+      color: #2D1B4E;
       overflow-y: auto;
       overflow-x: hidden;
       height: auto;
@@ -27,35 +27,41 @@
 
     /* Brand Theme */
     :root {
-      --brand-dark: #0B1C3D;
-      --brand-red: #B11217;
+      --brand-dark: #5B3A7D;
+      --brand-red: #FF6B35;
       --brand-white: #FFFFFF;
-      --brand-light: #F4F6F8;
-      --shadow-premium: 0 20px 35px -12px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.02);
-      --shadow-glow: 0 0 0 1px rgba(177, 18, 23, 0.08), 0 12px 28px -8px rgba(0, 0, 0, 0.08);
+      --brand-light: #F8F6FB;
+      --shadow-premium: 0 22px 38px -14px rgba(45, 27, 78, 0.18), 0 1px 2px rgba(0, 0, 0, 0.02);
+      --shadow-glow: 0 0 0 1px rgba(255, 107, 53, 0.08), 0 12px 28px -8px rgba(45, 27, 78, 0.12);
       --transition-smooth: all 0.3s cubic-bezier(0.2, 0.95, 0.4, 1.1);
     }
 
     /* Header */
     header {
       position: fixed;
-      top: 0;
+      top: 24px;
+      left: 0;
       width: 100%;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(177, 18, 23, 0.12);
-      z-index: 100;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
     }
     .navbar {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 14px 32px;
+      pointer-events: auto;
+      width: 90%;
+      max-width: 1300px;
+      padding: 10px 28px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-radius: 80px;
+      border: 1px solid rgba(255, 107, 53, 0.15);
+      box-shadow: 0 12px 28px rgba(45, 27, 78, 0.1);
     }
     .brand {
       display: flex;
@@ -63,9 +69,12 @@
       gap: 12px;
       font-weight: 800;
       font-size: 1.5rem;
-      color: var(--brand-red);
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--brand-red), #e85a2b);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
       text-decoration: none;
-      letter-spacing: -0.3px;
     }
     .brand i { font-size: 1.6rem; }
     .btn-back {
@@ -85,10 +94,9 @@
 
     /* Hero */
     .hero-section {
-      background: linear-gradient(125deg, #0B1C3D 0%, #1a2f58 100%);
+      background: linear-gradient(125deg, #5B3A7D 0%, #7b56a3 100%);
       color: white;
-      padding: 130px 24px 50px;
-      margin-top: 68px;
+      padding: 140px 24px 60px;
       position: relative;
     }
     .hero-content { max-width: 1280px; margin: 0 auto; }
@@ -96,7 +104,7 @@
       display: inline-flex;
       align-items: center;
       gap: 10px;
-      background: rgba(177, 18, 23, 0.2);
+      background: rgba(255, 107, 53, 0.22);
       backdrop-filter: blur(4px);
       padding: 10px 22px;
       border-radius: 60px;
@@ -107,10 +115,11 @@
     .hero-title {
       font-size: clamp(2.4rem, 5vw, 3.6rem);
       font-weight: 800;
+      font-family: 'Poppins', sans-serif;
       line-height: 1.2;
       margin-bottom: 18px;
     }
-    .hero-title span { color: #ffc2c2; border-bottom: 3px solid var(--brand-red); }
+    .hero-title span { color: #ffe0cc; border-bottom: 3px solid var(--brand-red); }
     .hero-copy { max-width: 640px; font-size: 1.1rem; opacity: 0.9; line-height: 1.6; }
 
     /* Main container with scrollable card */
@@ -125,7 +134,7 @@
       box-shadow: var(--shadow-premium);
       padding: 0;
       transition: var(--transition-smooth);
-      border: 1px solid rgba(177, 18, 23, 0.05);
+      border: 1px solid rgba(255, 107, 53, 0.08);
       display: flex;
       flex-direction: column;
       max-height: calc(100vh - 180px);
@@ -190,7 +199,7 @@
       border-radius: 20px;
       border: 2px solid #e2edf7;
       background: #FEFEFE;
-      font-family: 'Inter', sans-serif;
+      font-family: 'Quicksand', sans-serif;
       font-size: 0.95rem;
       transition: 0.2s;
       outline: none;
@@ -198,7 +207,7 @@
     }
     .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
       border-color: var(--brand-red);
-      box-shadow: 0 0 0 3px rgba(177, 18, 23, 0.15);
+      box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.16);
     }
     textarea { min-height: 110px; resize: vertical; }
     .instructions {
@@ -242,7 +251,7 @@
     }
     .submit-btn {
       flex: 2;
-      background: linear-gradient(95deg, var(--brand-red), #8f0e12);
+      background: linear-gradient(95deg, var(--brand-red), #e85a2b);
       border: none;
       border-radius: 60px;
       padding: 16px 24px;
@@ -251,13 +260,13 @@
       color: white;
       cursor: pointer;
       transition: var(--transition-smooth);
-      box-shadow: 0 6px 14px rgba(177,18,23,0.25);
+      box-shadow: 0 6px 14px rgba(255,107,53,0.25);
       display: flex;
       align-items: center;
       justify-content: center;
       gap: 12px;
     }
-    .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(177,18,23,0.3); }
+    .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 14px 28px rgba(255,107,53,0.3); }
     .cancel-btn {
       flex: 1;
       background: #f1f5f9;
@@ -310,7 +319,7 @@
       color: #4a3b1f;
     }
     footer {
-      background: var(--brand-dark);
+      background: #3d2560;
       color: #b9c3da;
       padding: 40px 24px;
       text-align: center;
@@ -324,7 +333,7 @@
       .field-row { grid-template-columns: 1fr; gap: 18px; }
       .help-grid { grid-template-columns: 1fr; }
       .navbar { padding: 12px 20px; }
-      .hero-section { padding: 110px 20px 40px; }
+      .hero-section { padding: 125px 20px 40px; }
       .inner-scroll-content { padding: 24px 20px 32px; }
       .submit-btn, .cancel-btn { padding: 14px 18px; }
     }
@@ -333,7 +342,7 @@
 <body>
 <header>
   <div class="navbar">
-    <a href="index.html" class="brand"><i class="fas fa-shield-alt"></i> CommitteeHub</a>
+    <a href="index.html" class="brand">HalaCircle</a>
     <a href="index.html" class="btn-back"><i class="fas fa-arrow-left"></i> Back to Home</a>
   </div>
 </header>
@@ -342,7 +351,7 @@
   <div class="hero-content">
     <div class="hero-badge"><i class="fas fa-rocket"></i> Launch Your Savings Circle</div>
     <h1 class="hero-title">Start Your Committee <span>Today</span></h1>
-    <p class="hero-copy">Create a trusted committee and connect with verified members. Our team reviews and publishes your listing within 24 hours — fast, secure, and community-first.</p>
+    <p class="hero-copy">Create a trusted committee and connect with verified members. Our team reviews and publishes your listing within 24 hours - fast, secure, and community-first.</p>
   </div>
 </section>
 
@@ -351,7 +360,7 @@
     <div class="inner-scroll-content">
       <div class="form-intro">
         <h3><i class="fas fa-lightbulb"></i> Before You Begin</h3>
-        <p>Ensure your committee has clear rules, payment schedule and transparency. Well‑structured committees attract serious participants. Our admin team will assist in verification.</p>
+        <p>Ensure your committee has clear rules, payment schedule and transparency. Well-structured committees attract serious participants. Our admin team will assist in verification.</p>
       </div>
 
       <form id="committeeForm" novalidate>
@@ -388,7 +397,7 @@
             <div class="form-group">
               <label><i class="fas fa-calendar-alt"></i> Duration (Months)</label>
               <input id="duration" type="number" min="2" max="36" placeholder="12" required />
-              <span class="instructions">2 – 36 months cycle</span>
+              <span class="instructions">2 - 36 months cycle</span>
               <span class="error-text" id="errorDuration"></span>
             </div>
             <div class="form-group">
@@ -449,14 +458,14 @@
 
       <div class="disclaimer">
         <strong><i class="fas fa-gavel"></i> Important Disclaimer:</strong>
-        <p>CommitteeHub acts only as a discovery platform. We do not facilitate any financial exchanges, guarantee member behavior, or assume liability for any disputes. All participants must conduct due diligence and sign local agreements before joining. Use at your own discretion.</p>
+        <p>HalaCircle acts only as a discovery platform. We do not facilitate any financial exchanges, guarantee member behavior, or assume liability for any disputes. All participants must conduct due diligence and sign local agreements before joining. Use at your own discretion.</p>
       </div>
     </div>
   </div>
 </main>
 
 <footer>
-  <p>© 2026 CommitteeHub — Pakistan's trusted committee network</p>
+  <p>© 2026 HalaCircle — Pakistan's trusted committee network</p>
 </footer>
 
 <script>
@@ -522,7 +531,7 @@
       isValid = false;
     }
     if (isNaN(duration) || duration < 2 || duration > 36) {
-      document.getElementById('errorDuration').textContent = 'Duration must be 2–36 months';
+      document.getElementById('errorDuration').textContent = 'Duration must be 2-36 months';
       isValid = false;
     }
     if (!city) {

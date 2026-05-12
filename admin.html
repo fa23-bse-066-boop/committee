@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>CommitteeHub | Premium Admin Control</title>
+  <title>HalaCircle | Platform Admin</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <style>
     * {
@@ -16,22 +16,22 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: #F4F6F8;
-      color: #0B1C3D;
+      font-family: 'Quicksand', sans-serif;
+      background: #F8F6FB;
+      color: #2D1B4E;
       overflow-x: hidden;
     }
 
     /* Brand Colors */
     :root {
-      --brand-dark: #0B1C3D;
-      --brand-red: #B11217;
+      --brand-dark: #5B3A7D;
+      --brand-red: #FF6B35;
       --brand-white: #FFFFFF;
-      --brand-light: #F4F6F8;
-      --gradient-primary: linear-gradient(135deg, #0B1C3D 0%, #1a2f58 100%);
-      --gradient-accent: linear-gradient(135deg, #B11217, #8a0e12);
+      --brand-light: #F8F6FB;
+      --gradient-primary: linear-gradient(135deg, #5B3A7D 0%, #7b56a3 100%);
+      --gradient-accent: linear-gradient(135deg, #FF6B35, #e85a2b);
       --shadow-premium: 0 20px 35px -12px rgba(0, 0, 0, 0.12), 0 1px 2px rgba(0, 0, 0, 0.03);
-      --shadow-glow: 0 0 0 1px rgba(177, 18, 23, 0.08), 0 10px 25px -8px rgba(0, 0, 0, 0.1);
+      --shadow-glow: 0 0 0 1px rgba(255, 107, 53, 0.08), 0 10px 25px -8px rgba(0, 0, 0, 0.1);
       --transition-smooth: all 0.3s cubic-bezier(0.2, 0.95, 0.4, 1);
     }
 
@@ -39,7 +39,7 @@
     .auth-overlay {
       position: fixed;
       inset: 0;
-      background: rgba(11, 28, 61, 0.92);
+      background: rgba(45, 27, 78, 0.92);
       backdrop-filter: blur(12px);
       display: grid;
       place-items: center;
@@ -54,12 +54,12 @@
       width: 90%;
       text-align: center;
       box-shadow: var(--shadow-premium);
-      border: 1px solid rgba(177, 18, 23, 0.15);
+      border: 1px solid rgba(255, 107, 53, 0.15);
       animation: floatIn 0.4s ease;
     }
-    .login-card h2 { font-weight: 800; font-size: 1.9rem; background: var(--gradient-accent); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 12px; }
+    .login-card h2 { font-weight: 800; font-size: 1.9rem; font-family: 'Poppins', sans-serif; background: var(--gradient-accent); background-clip: text; -webkit-background-clip: text; color: transparent; margin-bottom: 12px; }
     .login-card input { width: 100%; padding: 16px 20px; border: 2px solid #e2e8f0; border-radius: 60px; margin: 20px 0; font-weight: 500; transition: 0.2s; }
-    .login-card input:focus { border-color: var(--brand-red); outline: none; box-shadow: 0 0 0 4px rgba(177,18,23,0.15); }
+    .login-card input:focus { border-color: var(--brand-red); outline: none; box-shadow: 0 0 0 4px rgba(255,107,53,0.16); }
     .login-card button { background: var(--gradient-accent); border: none; width: 100%; padding: 14px; border-radius: 60px; font-weight: 800; color: white; font-size: 1rem; cursor: pointer; transition: 0.2s; }
     .login-card button:hover { transform: translateY(-3px); box-shadow: 0 12px 25px -8px var(--brand-red); }
 
@@ -71,7 +71,7 @@
     /* SIDEBAR ATTRACTIVE */
     .sidebar-premium {
       width: 280px;
-      background: var(--brand-dark);
+      background: linear-gradient(180deg, #5B3A7D 0%, #3d2560 100%);
       backdrop-filter: blur(0px);
       padding: 32px 24px;
       display: flex;
@@ -105,8 +105,8 @@
     .logo-text {
       font-weight: 800;
       font-size: 1.45rem;
+      font-family: 'Poppins', sans-serif;
       color: white;
-      letter-spacing: -0.3px;
     }
     .nav-premium {
       flex: 1;
@@ -128,10 +128,10 @@
     .nav-item-premium .left { display: flex; align-items: center; gap: 14px; }
     .nav-item-premium i { width: 24px; font-size: 1.2rem; }
     .nav-item-premium.active {
-      background: rgba(177, 18, 23, 0.2);
+      background: rgba(255, 107, 53, 0.18);
       color: white;
       border-left: 4px solid var(--brand-red);
-      background: linear-gradient(90deg, rgba(177,18,23,0.2) 0%, rgba(11,28,61,0) 100%);
+      background: linear-gradient(90deg, rgba(255,107,53,0.22) 0%, rgba(91,58,125,0) 100%);
     }
     .nav-item-premium:hover:not(.active) { background: rgba(255,255,255,0.08); color: white; }
     .badge-premium {
@@ -172,7 +172,7 @@
       margin-bottom: 32px;
       flex-wrap: wrap;
     }
-    .page-header h1 { font-size: 2rem; font-weight: 800; background: var(--gradient-primary); background-clip: text; -webkit-background-clip: text; color: transparent; }
+    .page-header h1 { font-size: 2rem; font-weight: 800; font-family: 'Poppins', sans-serif; background: var(--gradient-primary); background-clip: text; -webkit-background-clip: text; color: transparent; }
 
     /* STATS GRID PREMIUM */
     .stats-premium {
@@ -191,7 +191,7 @@
       position: relative;
       overflow: hidden;
     }
-    .stat-premium-card:hover { transform: translateY(-6px); box-shadow: 0 28px 40px -16px rgba(177,18,23,0.2); }
+    .stat-premium-card:hover { transform: translateY(-6px); box-shadow: 0 28px 40px -16px rgba(255,107,53,0.22); }
     .stat-icon { font-size: 2.4rem; margin-bottom: 16px; color: var(--brand-red); }
     .stat-premium-card h3 { font-size: 2.2rem; font-weight: 800; margin-bottom: 6px; }
     .stat-premium-card p { color: #5a6874; font-weight: 600; letter-spacing: -0.2px; }
@@ -216,10 +216,10 @@
     .badge-verified { background: #e6f7ec; color: #1e7b48; }
     .badge-fresher { background: #ffeaea; color: var(--brand-red); }
     .action-btn { border: none; background: transparent; font-weight: 700; padding: 8px 14px; border-radius: 30px; cursor: pointer; transition: 0.2s; margin: 0 4px; }
-    .btn-approve { background: #0B1C3D; color: white; }
+    .btn-approve { background: var(--brand-dark); color: white; }
     .btn-approve:hover { background: var(--brand-red); transform: translateY(-2px); }
     .btn-reject { background: #f1f3f5; color: #a51b1b; }
-    .btn-forward { background: #e6f0ff; color: #0B1C3D; }
+    .btn-forward { background: #f1e9ff; color: var(--brand-dark); }
     .btn-delete { background: #fff0f0; color: var(--brand-red); }
     .subtab-group { display: flex; gap: 12px; margin-bottom: 24px; }
     .subtab { background: #f1f5f9; border: none; padding: 10px 24px; border-radius: 40px; font-weight: 700; cursor: pointer; transition: 0.2s; }
@@ -235,12 +235,12 @@
 
 <div class="auth-overlay" id="authOverlay">
   <div class="login-card">
-    <div class="logo-icon" style="margin: 0 auto 12px; width: 60px; height: 60px; font-size: 2rem;">🛡️</div>
-    <h2>Admin Portal</h2>
-    <p style="color:#5a6874;">Secure access · Premium control</p>
+    <div class="logo-icon" style="margin: 0 auto 12px; width: 60px; height: 60px; font-size: 2rem;">🎯</div>
+    <h2>Admin Dashboard</h2>
+    <p style="color:#5a6874;">Secure access · HalaCircle management</p>
     <input type="password" id="adminPass" placeholder="Enter master password" autocomplete="off">
     <button id="unlockBtn">🔓 Unlock Dashboard</button>
-    <div id="loginErr" style="color:#B11217; margin-top: 12px; font-weight:600;"></div>
+    <div id="loginErr" style="color:#FF6B35; margin-top: 12px; font-weight:600;"></div>
   </div>
 </div>
 
@@ -248,8 +248,8 @@
   <!-- ATTRACTIVE SIDEBAR -->
   <aside class="sidebar-premium">
     <div class="logo-area">
-      <div class="logo-icon">🏦</div>
-      <div class="logo-text">CommitteeHub</div>
+      <div class="logo-icon">📊</div>
+      <div class="logo-text">HalaCircle</div>
     </div>
     <div class="nav-premium">
       <div class="nav-item-premium active" data-view="dashboard">
@@ -283,7 +283,7 @@
   <main class="main-premium">
     <div class="page-header">
       <h1 id="pageTitle">Executive Dashboard</h1>
-      <div><i class="fas fa-shield-alt" style="color:#B11217;"></i> <span style="font-weight:500;">Secure Admin Zone</span></div>
+      <div><i class="fas fa-shield-alt" style="color:#FF6B35;"></i> <span style="font-weight:500;">Secure Admin Zone</span></div>
     </div>
 
     <!-- DASHBOARD VIEW -->
@@ -294,7 +294,7 @@
         <div class="stat-premium-card"><div class="stat-icon"><i class="fas fa-handshake"></i></div><h3 id="statJoinRequests">0</h3><p>New Join Requests</p><div class="quick-action-row"><button class="quick-btn" data-quick="requests">📬 Handle Now</button></div></div>
         <div class="stat-premium-card"><div class="stat-icon"><i class="fas fa-check-double"></i></div><h3 id="statActiveCommittees">0</h3><p>Active Committees</p><div class="quick-action-row"><button class="quick-btn" data-quick="active">📊 Overview</button></div></div>
       </div>
-      <div class="data-card"><h2><i class="fas fa-bolt" style="color:#B11217;"></i> Quick Actions</h2><div style="display: flex; gap: 16px; flex-wrap: wrap;"><button class="btn-approve" style="padding:12px 28px;" data-quick="users">👥 Approve Pending Users</button><button class="btn-approve" style="background:#0B1C3D;" data-quick="committees">🏛️ Approve Committees</button><button class="btn-forward" data-quick="requests">📨 Forward Pending Requests</button></div></div>
+      <div class="data-card"><h2><i class="fas fa-bolt" style="color:#FF6B35;"></i> Quick Actions</h2><div style="display: flex; gap: 16px; flex-wrap: wrap;"><button class="btn-approve" style="padding:12px 28px;" data-quick="users">👥 Approve Pending Users</button><button class="btn-approve" style="background:#5B3A7D;" data-quick="committees">🏛️ Approve Committees</button><button class="btn-forward" data-quick="requests">📨 Forward Pending Requests</button></div></div>
     </div>
 
     <!-- PENDING USERS -->
@@ -313,7 +313,7 @@
     <div id="viewRejected" style="display:none;"><div class="data-card"><div class="subtab-group"><button class="subtab active" data-rej="users">Rejected Users</button><button class="subtab" data-rej="committees">Rejected Committees</button></div><div id="rejUsersPanel"><table><thead><tr><th>Name</th><th>Phone</th><th>City</th><th>Action</th></tr></thead><tbody id="rejectedUsersBody"></tbody></table></div><div id="rejCommitteesPanel" style="display:none;"><table><thead><tr><th>Committee</th><th>Organizer</th><th>Amount</th><th>City</th><th>Restore</th></tr></thead><tbody id="rejectedCommBody"></tbody></table></div></div></div>
   </main>
 </div>
-<footer>© 2026 CommitteeHub — Premium Admin Suite | Secure Management Panel</footer>
+<footer>© 2026 HalaCircle — Admin Suite | Secure Management Panel</footer>
 
 <script>
   // ----- PREMIUM DASHBOARD STORAGE -----

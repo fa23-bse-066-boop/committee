@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
-  <title>CommitteeHub — Join the Trusted Network</title>
+  <title>HalaCircle — Join the Trusted Network</title>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 72 72'%3E%3Ctext y='50%25' x='50%25' dominant-baseline='middle' text-anchor='middle' font-size='48'%3E%F0%9F%8F%A6%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&family=Poppins:wght@600;700;800;900&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
   <style>
     * {
@@ -17,43 +17,49 @@
     }
 
     body {
-      font-family: 'Inter', sans-serif;
-      background: #F4F6F8;
-      color: #0B1C3D;
+      font-family: 'Quicksand', sans-serif;
+      background: #F8F6FB;
+      color: #2D1B4E;
       overflow-x: hidden;
     }
 
     /* Brand Theme */
     :root {
-      --brand-dark: #0B1C3D;
-      --brand-red: #B11217;
+      --brand-dark: #5B3A7D;
+      --brand-red: #FF6B35;
       --brand-white: #FFFFFF;
-      --brand-light: #F4F6F8;
-      --shadow-premium: 0 20px 35px -12px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.02);
-      --shadow-glow: 0 0 0 1px rgba(177, 18, 23, 0.08), 0 12px 28px -8px rgba(0, 0, 0, 0.08);
+      --brand-light: #F8F6FB;
+      --shadow-premium: 0 22px 38px -14px rgba(45, 27, 78, 0.18), 0 1px 2px rgba(0, 0, 0, 0.02);
+      --shadow-glow: 0 0 0 1px rgba(255, 107, 53, 0.08), 0 12px 28px -8px rgba(45, 27, 78, 0.12);
       --transition-smooth: all 0.3s cubic-bezier(0.2, 0.95, 0.4, 1.1);
     }
 
     /* Header */
     header {
       position: fixed;
-      top: 0;
+      top: 24px;
+      left: 0;
       width: 100%;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid rgba(177, 18, 23, 0.12);
-      z-index: 100;
-      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+      z-index: 1000;
+      display: flex;
+      justify-content: center;
+      pointer-events: none;
     }
     .navbar {
-      max-width: 1400px;
-      margin: 0 auto;
-      padding: 14px 32px;
+      pointer-events: auto;
+      width: 90%;
+      max-width: 1300px;
+      padding: 10px 28px;
       display: flex;
       align-items: center;
       justify-content: space-between;
       gap: 20px;
       flex-wrap: wrap;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-radius: 80px;
+      border: 1px solid rgba(255, 107, 53, 0.15);
+      box-shadow: 0 12px 28px rgba(45, 27, 78, 0.1);
     }
     .brand {
       display: flex;
@@ -61,9 +67,12 @@
       gap: 12px;
       font-weight: 800;
       font-size: 1.5rem;
-      color: var(--brand-red);
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, var(--brand-red), #e85a2b);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
       text-decoration: none;
-      letter-spacing: -0.3px;
     }
     .brand i { font-size: 1.6rem; }
     .nav-links {
@@ -74,7 +83,8 @@
     .nav-links a {
       text-decoration: none;
       color: var(--brand-dark);
-      font-weight: 600;
+      font-weight: 700;
+      font-size: 0.9rem;
       transition: var(--transition-smooth);
     }
     .nav-links a:hover { color: var(--brand-red); }
@@ -87,6 +97,7 @@
       cursor: pointer;
       text-decoration: none;
       display: inline-block;
+      font-family: 'Quicksand', sans-serif;
     }
     .btn-outline {
       background: transparent;
@@ -96,16 +107,15 @@
     .btn-primary {
       background: var(--brand-red);
       color: white;
-      box-shadow: 0 4px 12px rgba(177, 18, 23, 0.25);
+      box-shadow: 0 5px 12px rgba(255, 107, 53, 0.28);
     }
     .btn-primary:hover, .btn-outline:hover { transform: translateY(-2px); }
 
     /* Hero Section */
     .page-header {
-      background: linear-gradient(125deg, #0B1C3D 0%, #1a2f58 100%);
+      background: linear-gradient(125deg, #5B3A7D 0%, #7b56a3 100%);
       color: white;
-      padding: 110px 28px 60px;
-      margin-top: 68px;
+      padding: 140px 28px 70px;
       position: relative;
     }
     .page-title {
@@ -115,6 +125,7 @@
     .page-title h1 {
       font-size: clamp(2.2rem, 4vw, 3.2rem);
       font-weight: 800;
+      font-family: 'Poppins', sans-serif;
       margin-bottom: 12px;
     }
     .breadcrumb { opacity: 0.85; font-weight: 500; }
@@ -131,7 +142,7 @@
       border-radius: 44px;
       padding: 44px;
       box-shadow: var(--shadow-premium);
-      border: 1px solid rgba(177, 18, 23, 0.06);
+      border: 1px solid rgba(255, 107, 53, 0.08);
     }
 
     /* Tabs */
@@ -158,7 +169,7 @@
     .tab-btn.active {
       background: var(--brand-red);
       color: white;
-      box-shadow: 0 6px 14px rgba(177, 18, 23, 0.25);
+      box-shadow: 0 6px 14px rgba(255, 107, 53, 0.25);
     }
     .tab-panel { animation: fadeIn 0.35s ease; }
 
@@ -172,7 +183,7 @@
       border-radius: 20px;
       border: 2px solid #e2edf7;
       background: #FEFEFE;
-      font-family: 'Inter', sans-serif;
+      font-family: 'Quicksand', sans-serif;
       font-size: 0.95rem;
       transition: 0.2s;
       outline: none;
@@ -180,7 +191,7 @@
     }
     .form-group input:focus, .form-group textarea:focus {
       border-color: var(--brand-red);
-      box-shadow: 0 0 0 3px rgba(177, 18, 23, 0.12);
+      box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.16);
     }
     textarea { min-height: 110px; resize: vertical; }
     .instructions { font-size: 0.75rem; color: #6c7a8e; }
@@ -209,7 +220,7 @@
       border: none;
       border-radius: 60px;
       padding: 16px;
-      background: linear-gradient(95deg, var(--brand-red), #8f0e12);
+      background: linear-gradient(95deg, var(--brand-red), #e85a2b);
       color: white;
       font-weight: 800;
       font-size: 1rem;
@@ -221,7 +232,7 @@
       justify-content: center;
       gap: 10px;
     }
-    .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(177, 18, 23, 0.3); }
+    .submit-btn:hover { transform: translateY(-3px); box-shadow: 0 12px 25px rgba(255, 107, 53, 0.3); }
     .redirect-committee-btn {
       display: inline-flex;
       align-items: center;
@@ -260,7 +271,7 @@
     }
 
     footer {
-      background: var(--brand-dark);
+      background: #3d2560;
       color: #b9c3da;
       padding: 48px 32px 30px;
       margin-top: 40px;
@@ -290,18 +301,18 @@
     }
     @media (max-width: 560px) {
       .footer-grid { grid-template-columns: 1fr; }
-      .page-header { padding: 90px 20px 50px; }
+      .page-header { padding: 125px 20px 50px; }
     }
   </style>
 </head>
 <body>
 <header>
   <div class="navbar">
-    <a href="index.html" class="brand"><i class="fas fa-shield-alt"></i> CommitteeHub</a>
+    <a href="index.html" class="brand">HalaCircle</a>
     <div class="nav-links">
       <a href="index.html">Home</a>
       <a href="index.html#browse">Browse</a>
-      <a href="index.html#works">How It Works</a>
+      <a href="index.html#journey">Journey</a>
     </div>
     <div class="nav-actions">
       <a href="admin.html" class="btn btn-outline">Login</a>
@@ -313,8 +324,8 @@
 <section class="page-header">
   <div class="page-title">
     <p class="breadcrumb"><i class="fas fa-home"></i> Home / Register</p>
-    <h1>Join CommitteeHub <i class="fas fa-user-plus"></i></h1>
-    <p style="max-width: 500px; margin-top: 10px;">Become part of Pakistan’s most trusted committee ecosystem</p>
+    <h1>Join HalaCircle <i class="fas fa-user-plus"></i></h1>
+    <p style="max-width: 500px; margin-top: 10px;">Become part of Pakistan's most trusted committee ecosystem</p>
   </div>
 </section>
 
@@ -373,7 +384,7 @@
           <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Register Now</button>
           <div class="success-panel" id="userSuccess">
             <div class="success-icon"><i class="fas fa-check-circle"></i></div>
-            <h3 style="color:#0B1C3D;">Registration Request Sent!</h3>
+            <h3 style="color:var(--brand-dark);">Registration Request Sent!</h3>
             <p>Your account will be reviewed by admin & approved shortly. You'll receive access to browse committees.</p>
           </div>
         </form>
@@ -381,11 +392,11 @@
 
       <!-- Committee Listing Panel (with redirect) -->
       <div class="tab-panel" id="panelCommittee" style="display:none;">
-        <div style="background: linear-gradient(135deg, #fef2e8, #fff5eb); border-radius: 32px; padding: 32px 28px; text-align: center; border: 1px solid rgba(177,18,23,0.15);">
+        <div style="background: linear-gradient(135deg, #fff6ee, #fbf4ff); border-radius: 32px; padding: 32px 28px; text-align: center; border: 1px solid rgba(255,107,53,0.15);">
           <i class="fas fa-chart-line" style="font-size: 2.5rem; color: var(--brand-red); margin-bottom: 12px; display: inline-block;"></i>
           <h3 style="color: var(--brand-dark); margin-bottom: 12px;">Launch Your Committee</h3>
           <p style="color: #4a5b74; margin-bottom: 24px;">Use our dedicated committee creation form with step-by-step guidance to reach thousands of potential members.</p>
-          <a href="committee-create.html" class="redirect-committee-btn"><i class="fas fa-arrow-right"></i> Create Committee →</a>
+          <a href="committee-create.html" class="redirect-committee-btn"><i class="fas fa-arrow-right"></i> Create Committee</a>
         </div>
         <div class="disclaimer-box" style="margin-top: 28px;">
           <i class="fas fa-shield-alt"></i> <strong>Organizer Tip:</strong> Provide transparent rules and clear payment schedule to build trust faster.
@@ -393,19 +404,19 @@
       </div>
     </div>
     <div class="disclaimer-box">
-      <i class="fas fa-exclamation-triangle"></i> <strong>Disclaimer:</strong> CommitteeHub is a discovery platform only. We do not facilitate any financial transactions nor assume responsibility for disputes or losses between members and organizers.
+      <i class="fas fa-exclamation-triangle"></i> <strong>Disclaimer:</strong> HalaCircle is a discovery platform only. We do not facilitate any financial transactions nor assume responsibility for disputes or losses between members and organizers.
     </div>
   </div>
 </main>
 
 <footer>
   <div class="footer-grid">
-    <div class="footer-brand"><h3>CommitteeHub</h3><p>Empowering community savings across Pakistan by connecting trusted organizers with reliable members.</p></div>
-    <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="index.html#browse">Browse Committees</a><a href="index.html#works">How It Works</a></div>
-    <div class="footer-col"><h4>Contact</h4><p>help@committeehub.pk</p><p>+92 321 5678901</p></div>
-    <div class="footer-col"><h4>Legal</h4><p>CommitteeHub only lists committees. All financial matters are between parties.</p></div>
+    <div class="footer-brand"><h3>HalaCircle</h3><p>Empowering community savings across Pakistan by connecting trusted organizers with reliable members.</p></div>
+    <div class="footer-col"><h4>Quick Links</h4><a href="index.html">Home</a><a href="index.html#browse">Browse Committees</a><a href="index.html#journey">Journey</a></div>
+    <div class="footer-col"><h4>Contact</h4><p>help@halacircle.pk</p><p>+92 321 5678901</p></div>
+    <div class="footer-col"><h4>Legal</h4><p>HalaCircle only lists committees. All financial matters are between parties.</p></div>
   </div>
-  <div class="footer-bottom">© 2026 CommitteeHub — Pakistan's most trusted committee platform</div>
+  <div class="footer-bottom">© 2026 HalaCircle — Pakistan's most trusted committee platform</div>
 </footer>
 
 <script>
@@ -451,7 +462,7 @@
     if (/[^A-Za-z0-9]/.test(val)) score++;
     const percent = score * 25;
     passwordBar.style.width = `${percent}%`;
-    if (score <= 1) { passwordBar.style.backgroundColor = '#B11217'; strengthLabel.textContent = 'Weak password'; }
+    if (score <= 1) { passwordBar.style.backgroundColor = '#FF6B35'; strengthLabel.textContent = 'Weak password'; }
     else if (score === 2) { passwordBar.style.backgroundColor = '#f59e0b'; strengthLabel.textContent = 'Medium strength'; }
     else { passwordBar.style.backgroundColor = '#15803d'; strengthLabel.textContent = 'Strong password'; }
   };
